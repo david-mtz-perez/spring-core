@@ -214,7 +214,7 @@ public class EmployeeControllerTest {
     @MethodSource("provideEmployeeDataPatch")
     public void testPatchEmployee(String id, EmployeeDTO dto, EmployeeDTOResponse responseDto) throws Exception {
         Map<String, Object> updates = Map.of("name", dto.getName() + " patched");
-        EmployeeDTO updatedDto = new EmployeeDTO(id, dto.getName() + " patched", "david@gmail.com", "12354353");
+        EmployeeDTO updatedDto = new EmployeeDTO(id, dto.getName() + " patched", "david@gmail.com", "12354353",1000d,10);
 
         Mockito.when(service.patch(eq(id), anyMap())).thenReturn(updatedDto);
         Mockito.when(mapper.DTOToResponse(updatedDto)).thenReturn(responseDto);
@@ -229,7 +229,7 @@ public class EmployeeControllerTest {
     @ParameterizedTest
     @MethodSource("provideEmployeeData")
     public void testGetPaginatedEmployees(String ignoredId, EmployeeDTO dto, EmployeeDTOResponse ignoredResponseDto) throws Exception {
-        EmployeeDTO searchFields = new EmployeeDTO(null, "David", null, null);
+        EmployeeDTO searchFields = new EmployeeDTO(null, "David", null, null,null,null);
         var paginatedDto = new PaginatedDTO<EmployeeDTO>();
         paginatedDto.setCurrentPage(0);
         paginatedDto.setPageSize(5);

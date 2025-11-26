@@ -1,0 +1,640 @@
+2025-11-26 20:59:10.905 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-11-26 20:59:10.957 [main] INFO  c.t.spring.SpringCoreApplication - Starting SpringCoreApplication using Java 23.0.2 with PID 26692 (C:\Users\N3oxX\IdeaProjects\spring-core\target\classes started by N3oxX in C:\Users\N3oxX\IdeaProjects\spring-core)
+2025-11-26 20:59:10.958 [main] DEBUG c.t.spring.SpringCoreApplication - Running with Spring Boot v3.3.10, Spring v6.1.18
+2025-11-26 20:59:10.958 [main] INFO  c.t.spring.SpringCoreApplication - No active profile set, falling back to 1 default profile: "default"
+2025-11-26 20:59:11.572 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-26 20:59:11.620 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 42 ms. Found 1 JPA repository interface.
+2025-11-26 20:59:12.114 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-11-26 20:59:12.123 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-11-26 20:59:12.125 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-26 20:59:12.125 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.39]
+2025-11-26 20:59:12.168 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-11-26 20:59:12.168 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1169 ms
+2025-11-26 20:59:12.298 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-26 20:59:12.351 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.5.3.Final
+2025-11-26 20:59:12.378 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-11-26 20:59:12.604 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-26 20:59:12.626 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-26 20:59:12.776 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@32f308c6
+2025-11-26 20:59:12.777 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-26 20:59:13.671 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-26 20:59:16.581 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-26 20:59:17.031 [main] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: OpenAPIConfig.customOpenAPI()
+2025-11-26 20:59:17.032 [main] INFO  c.t.s.common.aspect.LoggingAspect - Method OpenAPIConfig.customOpenAPI() executed with result: class OpenAPI {
+    openapi: 3.0.1
+    info: class Info {
+        title: Spring Core
+        description: Spring default CRUD boilerplate
+        summary: null
+        termsOfService: null
+        contact: class Contact {
+            name: David Martinez Perez
+            url: https://github.com/N3oxX
+            email: davidmn208@gmail.com
+        }
+        license: null
+        version: 1.0
+    }
+    externalDocs: class ExternalDocumentation {
+        description: Spring Documentation
+        url: https://spring.io/projects/spring-boot
+    }
+    servers: null
+    security: null
+    tags: null
+    paths: null
+    components: null
+}
+2025-11-26 20:59:17.699 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-11-26 20:59:17.714 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-11-26 20:59:17.721 [main] INFO  c.t.spring.SpringCoreApplication - Started SpringCoreApplication in 7.21 seconds (process running for 8.076)
+2025-11-26 21:04:52.200 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-26 21:04:52.201 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-11-26 21:04:52.201 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-11-26 21:04:52.305 [http-nio-8080-exec-1] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudController.create(..)
+2025-11-26 21:04:52.305 [http-nio-8080-exec-1] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudServiceImpl.create(..)
+2025-11-26 21:04:52.306 [http-nio-8080-exec-1] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudRepositoryImpl.save(..)
+2025-11-26 21:04:52.309 [http-nio-8080-exec-1] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudRepository.save(..)
+2025-11-26 21:04:52.496 [http-nio-8080-exec-1] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudRepository.save(..) executed with result: EmployeeDBO(name=david, email=david@gmail.com, phone=941298234, age=null, salary=1000.0, yearsOfService=5)
+2025-11-26 21:04:52.496 [http-nio-8080-exec-1] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudRepositoryImpl.save(..) executed with result: Employee(name=david, email=david@gmail.com, phone=941298234, age=null, salary=1000.0, yearsOfService=5)
+2025-11-26 21:04:52.496 [http-nio-8080-exec-1] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudServiceImpl.create(..) executed with result: EmployeeDTO(id=0c6be269-0d8f-4d49-a79b-46a720e2015c, name=david, email=david@gmail.com, phone=941298234, salary=1000.0, yearsOfService=5)
+2025-11-26 21:04:52.499 [http-nio-8080-exec-1] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudController.create(..) executed with result: <201 CREATED Created,EmployeeDTOResponse[id=0c6be269-0d8f-4d49-a79b-46a720e2015c, name=david, email=david@gmail.com, phone=941298234, salary=1000.0, yearsOfService=5, totalSalaryWithBonus=null],[]>
+2025-11-26 21:06:26.252 [http-nio-8080-exec-5] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: EmployeeController.calculateSalaryWithBonus(..)
+2025-11-26 21:06:26.252 [http-nio-8080-exec-5] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: EmployeeService.calculateSalaryWithLongevityBonus(..)
+2025-11-26 21:06:26.252 [http-nio-8080-exec-5] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudRepositoryImpl.getById(..)
+2025-11-26 21:06:26.254 [http-nio-8080-exec-5] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudRepository.findById(..)
+2025-11-26 21:06:26.299 [http-nio-8080-exec-5] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudRepository.findById(..) executed with result: Optional.empty
+2025-11-26 21:06:26.301 [http-nio-8080-exec-5] ERROR c.t.s.common.aspect.LoggingAspect - Exception in method: CrudRepositoryImpl.getById(..)
+com.template.spring.core.application.exception.UnknownEntityException: Entity not found with id: {{employeeId}}
+	at com.template.spring.common.crud.CrudRepositoryImpl.lambda$getById$0(CrudRepositoryImpl.java:45)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at com.template.spring.common.crud.CrudRepositoryImpl.getById(CrudRepositoryImpl.java:45)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:355)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:138)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.aspectj.AspectJAfterThrowingAdvice.invoke(AspectJAfterThrowingAdvice.java:64)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:57)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at com.template.spring.core.infrastructure.persistence.repository.EmployeeRepository$$SpringCGLIB$$0.getById(<generated>)
+	at com.template.spring.common.crud.CrudServiceImpl.getById(CrudServiceImpl.java:32)
+	at com.template.spring.core.application.service.EmployeeService.calculateSalaryWithLongevityBonus(EmployeeService.java:24)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:355)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.aspectj.AspectJAfterThrowingAdvice.invoke(AspectJAfterThrowingAdvice.java:64)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:57)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at com.template.spring.core.application.service.EmployeeService$$SpringCGLIB$$0.calculateSalaryWithLongevityBonus(<generated>)
+	at com.template.spring.core.web.controller.EmployeeController.calculateSalaryWithBonus(EmployeeController.java:33)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:355)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.aspectj.AspectJAfterThrowingAdvice.invoke(AspectJAfterThrowingAdvice.java:64)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:57)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at com.template.spring.core.web.controller.EmployeeController$$SpringCGLIB$$0.calculateSalaryWithBonus(<generated>)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1743)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-11-26 21:06:26.302 [http-nio-8080-exec-5] ERROR c.t.s.common.aspect.LoggingAspect - Exception in method: EmployeeService.calculateSalaryWithLongevityBonus(..)
+com.template.spring.core.application.exception.UnknownEntityException: Entity not found with id: {{employeeId}}
+	at com.template.spring.common.crud.CrudRepositoryImpl.lambda$getById$0(CrudRepositoryImpl.java:45)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at com.template.spring.common.crud.CrudRepositoryImpl.getById(CrudRepositoryImpl.java:45)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:355)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:138)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.aspectj.AspectJAfterThrowingAdvice.invoke(AspectJAfterThrowingAdvice.java:64)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:57)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at com.template.spring.core.infrastructure.persistence.repository.EmployeeRepository$$SpringCGLIB$$0.getById(<generated>)
+	at com.template.spring.common.crud.CrudServiceImpl.getById(CrudServiceImpl.java:32)
+	at com.template.spring.core.application.service.EmployeeService.calculateSalaryWithLongevityBonus(EmployeeService.java:24)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:355)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.aspectj.AspectJAfterThrowingAdvice.invoke(AspectJAfterThrowingAdvice.java:64)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:57)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at com.template.spring.core.application.service.EmployeeService$$SpringCGLIB$$0.calculateSalaryWithLongevityBonus(<generated>)
+	at com.template.spring.core.web.controller.EmployeeController.calculateSalaryWithBonus(EmployeeController.java:33)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:355)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.aspectj.AspectJAfterThrowingAdvice.invoke(AspectJAfterThrowingAdvice.java:64)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:57)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at com.template.spring.core.web.controller.EmployeeController$$SpringCGLIB$$0.calculateSalaryWithBonus(<generated>)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1743)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-11-26 21:06:26.304 [http-nio-8080-exec-5] ERROR c.t.s.common.aspect.LoggingAspect - Exception in method: EmployeeController.calculateSalaryWithBonus(..)
+com.template.spring.core.application.exception.UnknownEntityException: Entity not found with id: {{employeeId}}
+	at com.template.spring.common.crud.CrudRepositoryImpl.lambda$getById$0(CrudRepositoryImpl.java:45)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at com.template.spring.common.crud.CrudRepositoryImpl.getById(CrudRepositoryImpl.java:45)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:355)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:138)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.aspectj.AspectJAfterThrowingAdvice.invoke(AspectJAfterThrowingAdvice.java:64)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:57)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at com.template.spring.core.infrastructure.persistence.repository.EmployeeRepository$$SpringCGLIB$$0.getById(<generated>)
+	at com.template.spring.common.crud.CrudServiceImpl.getById(CrudServiceImpl.java:32)
+	at com.template.spring.core.application.service.EmployeeService.calculateSalaryWithLongevityBonus(EmployeeService.java:24)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:355)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.aspectj.AspectJAfterThrowingAdvice.invoke(AspectJAfterThrowingAdvice.java:64)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:57)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at com.template.spring.core.application.service.EmployeeService$$SpringCGLIB$$0.calculateSalaryWithLongevityBonus(<generated>)
+	at com.template.spring.core.web.controller.EmployeeController.calculateSalaryWithBonus(EmployeeController.java:33)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:355)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.aspectj.AspectJAfterThrowingAdvice.invoke(AspectJAfterThrowingAdvice.java:64)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:57)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)
+	at com.template.spring.core.web.controller.EmployeeController$$SpringCGLIB$$0.calculateSalaryWithBonus(<generated>)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1743)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-11-26 21:06:26.306 [http-nio-8080-exec-5] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: GenericControllerAdvice.handleUnknownEntityException(..)
+2025-11-26 21:06:26.307 [http-nio-8080-exec-5] INFO  c.t.s.common.aspect.LoggingAspect - Method GenericControllerAdvice.handleUnknownEntityException(..) executed with result: <400 BAD_REQUEST Bad Request,com.template.spring.core.application.exception.ErrorResponse@67db5fa3,[]>
+2025-11-26 21:06:42.542 [http-nio-8080-exec-6] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: EmployeeController.calculateSalaryWithBonus(..)
+2025-11-26 21:06:42.542 [http-nio-8080-exec-6] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: EmployeeService.calculateSalaryWithLongevityBonus(..)
+2025-11-26 21:06:42.542 [http-nio-8080-exec-6] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudRepositoryImpl.getById(..)
+2025-11-26 21:06:42.542 [http-nio-8080-exec-6] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudRepository.findById(..)
+2025-11-26 21:06:42.552 [http-nio-8080-exec-6] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudRepository.findById(..) executed with result: Optional[EmployeeDBO(name=david, email=david@gmail.com, phone=941298234, age=null, salary=1000.0, yearsOfService=5)]
+2025-11-26 21:06:42.552 [http-nio-8080-exec-6] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudRepositoryImpl.getById(..) executed with result: Employee(name=david, email=david@gmail.com, phone=941298234, age=null, salary=1000.0, yearsOfService=5)
+2025-11-26 21:06:42.554 [http-nio-8080-exec-6] INFO  c.t.s.common.aspect.LoggingAspect - Method EmployeeService.calculateSalaryWithLongevityBonus(..) executed with result: EmployeeDTOResponse[id=0c6be269-0d8f-4d49-a79b-46a720e2015c, name=david, email=david@gmail.com, phone=941298234, salary=1000.0, yearsOfService=5, totalSalaryWithBonus=1500.0]
+2025-11-26 21:06:42.554 [http-nio-8080-exec-6] INFO  c.t.s.common.aspect.LoggingAspect - Method EmployeeController.calculateSalaryWithBonus(..) executed with result: <200 OK OK,EmployeeDTOResponse[id=0c6be269-0d8f-4d49-a79b-46a720e2015c, name=david, email=david@gmail.com, phone=941298234, salary=1000.0, yearsOfService=5, totalSalaryWithBonus=1500.0],[]>
+2025-11-26 21:06:53.107 [http-nio-8080-exec-8] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudController.findAll()
+2025-11-26 21:06:53.107 [http-nio-8080-exec-8] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudServiceImpl.getAll()
+2025-11-26 21:06:53.107 [http-nio-8080-exec-8] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudRepositoryImpl.getAll()
+2025-11-26 21:06:53.109 [http-nio-8080-exec-8] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: ListCrudRepository.findAll()
+2025-11-26 21:06:53.181 [http-nio-8080-exec-8] INFO  c.t.s.common.aspect.LoggingAspect - Method ListCrudRepository.findAll() executed with result: [EmployeeDBO(name=david, email=david@gmail.com, phone=941298234, age=null, salary=null, yearsOfService=null), EmployeeDBO(name=david, email=david@gmail.com, phone=941298234, age=null, salary=1000.0, yearsOfService=5)]
+2025-11-26 21:06:53.181 [http-nio-8080-exec-8] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudRepositoryImpl.getAll() executed with result: [Employee(name=david, email=david@gmail.com, phone=941298234, age=null, salary=null, yearsOfService=null), Employee(name=david, email=david@gmail.com, phone=941298234, age=null, salary=1000.0, yearsOfService=5)]
+2025-11-26 21:06:53.181 [http-nio-8080-exec-8] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudServiceImpl.getAll() executed with result: [EmployeeDTO(id=417723d1-8260-4078-9e7d-2a58e55db503, name=david, email=david@gmail.com, phone=941298234, salary=null, yearsOfService=null), EmployeeDTO(id=0c6be269-0d8f-4d49-a79b-46a720e2015c, name=david, email=david@gmail.com, phone=941298234, salary=1000.0, yearsOfService=5)]
+2025-11-26 21:06:53.182 [http-nio-8080-exec-8] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudController.findAll() executed with result: <200 OK OK,[EmployeeDTOResponse[id=417723d1-8260-4078-9e7d-2a58e55db503, name=david, email=david@gmail.com, phone=941298234, salary=null, yearsOfService=null, totalSalaryWithBonus=null], EmployeeDTOResponse[id=0c6be269-0d8f-4d49-a79b-46a720e2015c, name=david, email=david@gmail.com, phone=941298234, salary=1000.0, yearsOfService=5, totalSalaryWithBonus=null]],[]>
+2025-11-26 21:08:52.347 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-26 21:08:52.348 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-11-26 21:08:52.349 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-11-26 21:08:55.026 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-11-26 21:08:55.052 [main] INFO  c.t.spring.SpringCoreApplication - Starting SpringCoreApplication using Java 23.0.2 with PID 6172 (C:\Users\N3oxX\IdeaProjects\spring-core\target\classes started by N3oxX in C:\Users\N3oxX\IdeaProjects\spring-core)
+2025-11-26 21:08:55.052 [main] DEBUG c.t.spring.SpringCoreApplication - Running with Spring Boot v3.3.10, Spring v6.1.18
+2025-11-26 21:08:55.052 [main] INFO  c.t.spring.SpringCoreApplication - No active profile set, falling back to 1 default profile: "default"
+2025-11-26 21:08:55.638 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-26 21:08:55.689 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 47 ms. Found 1 JPA repository interface.
+2025-11-26 21:08:56.152 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-11-26 21:08:56.159 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-11-26 21:08:56.160 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-26 21:08:56.161 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.39]
+2025-11-26 21:08:56.200 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-11-26 21:08:56.200 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1118 ms
+2025-11-26 21:08:56.332 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-26 21:08:56.369 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.5.3.Final
+2025-11-26 21:08:56.394 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-11-26 21:08:56.592 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-26 21:08:56.616 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-26 21:08:56.732 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5d5574c7
+2025-11-26 21:08:56.735 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-26 21:08:57.364 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-26 21:08:57.520 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-26 21:08:57.905 [main] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: OpenAPIConfig.customOpenAPI()
+2025-11-26 21:08:57.907 [main] INFO  c.t.s.common.aspect.LoggingAspect - Method OpenAPIConfig.customOpenAPI() executed with result: class OpenAPI {
+    openapi: 3.0.1
+    info: class Info {
+        title: Spring Core
+        description: Spring default CRUD boilerplate
+        summary: null
+        termsOfService: null
+        contact: class Contact {
+            name: David Martinez Perez
+            url: https://github.com/N3oxX
+            email: davidmn208@gmail.com
+        }
+        license: null
+        version: 1.0
+    }
+    externalDocs: class ExternalDocumentation {
+        description: Spring Documentation
+        url: https://spring.io/projects/spring-boot
+    }
+    servers: null
+    security: null
+    tags: null
+    paths: null
+    components: null
+}
+2025-11-26 21:08:58.515 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-11-26 21:08:58.526 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-11-26 21:08:58.531 [main] INFO  c.t.spring.SpringCoreApplication - Started SpringCoreApplication in 3.886 seconds (process running for 4.267)
+2025-11-26 21:09:01.802 [http-nio-8080-exec-3] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-26 21:09:01.803 [http-nio-8080-exec-3] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-11-26 21:09:01.803 [http-nio-8080-exec-3] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-11-26 21:09:01.821 [http-nio-8080-exec-3] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudController.findAll()
+2025-11-26 21:09:01.821 [http-nio-8080-exec-3] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudServiceImpl.getAll()
+2025-11-26 21:09:01.821 [http-nio-8080-exec-3] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudRepositoryImpl.getAll()
+2025-11-26 21:09:01.826 [http-nio-8080-exec-3] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: ListCrudRepository.findAll()
+2025-11-26 21:09:01.936 [http-nio-8080-exec-3] INFO  c.t.s.common.aspect.LoggingAspect - Method ListCrudRepository.findAll() executed with result: [EmployeeDBO(name=david, email=david@gmail.com, phone=941298234, age=null, salary=null, yearsOfService=null), EmployeeDBO(name=david, email=david@gmail.com, phone=941298234, age=null, salary=1000.0, yearsOfService=5)]
+2025-11-26 21:09:01.937 [http-nio-8080-exec-3] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudRepositoryImpl.getAll() executed with result: [Employee(name=david, email=david@gmail.com, phone=941298234, age=null, salary=null, yearsOfService=null), Employee(name=david, email=david@gmail.com, phone=941298234, age=null, salary=1000.0, yearsOfService=5)]
+2025-11-26 21:09:01.939 [http-nio-8080-exec-3] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudServiceImpl.getAll() executed with result: [EmployeeDTO(id=417723d1-8260-4078-9e7d-2a58e55db503, name=david, email=david@gmail.com, phone=941298234, salary=null, yearsOfService=null), EmployeeDTO(id=0c6be269-0d8f-4d49-a79b-46a720e2015c, name=david, email=david@gmail.com, phone=941298234, salary=1000.0, yearsOfService=5)]
+2025-11-26 21:09:01.942 [http-nio-8080-exec-3] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudController.findAll() executed with result: <200 OK OK,[EmployeeDTOResponse[id=417723d1-8260-4078-9e7d-2a58e55db503, name=david, email=david@gmail.com, phone=941298234, salary=null, yearsOfService=null, totalSalaryWithBonus=null], EmployeeDTOResponse[id=0c6be269-0d8f-4d49-a79b-46a720e2015c, name=david, email=david@gmail.com, phone=941298234, salary=1000.0, yearsOfService=5, totalSalaryWithBonus=null]],[]>
+2025-11-26 21:09:35.238 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-26 21:09:35.239 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-11-26 21:09:35.241 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-11-26 21:09:37.811 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-11-26 21:09:37.841 [main] INFO  c.t.spring.SpringCoreApplication - Starting SpringCoreApplication using Java 23.0.2 with PID 27560 (C:\Users\N3oxX\IdeaProjects\spring-core\target\classes started by N3oxX in C:\Users\N3oxX\IdeaProjects\spring-core)
+2025-11-26 21:09:37.841 [main] DEBUG c.t.spring.SpringCoreApplication - Running with Spring Boot v3.3.10, Spring v6.1.18
+2025-11-26 21:09:37.841 [main] INFO  c.t.spring.SpringCoreApplication - No active profile set, falling back to 1 default profile: "default"
+2025-11-26 21:09:38.350 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-26 21:09:38.394 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 39 ms. Found 1 JPA repository interface.
+2025-11-26 21:09:38.832 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-11-26 21:09:38.841 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-11-26 21:09:38.842 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-26 21:09:38.843 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.39]
+2025-11-26 21:09:38.878 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-11-26 21:09:38.879 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1007 ms
+2025-11-26 21:09:38.996 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-26 21:09:39.031 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.5.3.Final
+2025-11-26 21:09:39.052 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-11-26 21:09:39.241 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-26 21:09:39.261 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-26 21:09:39.352 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4aeaff64
+2025-11-26 21:09:39.352 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-26 21:09:39.962 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-26 21:09:40.115 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-26 21:09:40.507 [main] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: OpenAPIConfig.customOpenAPI()
+2025-11-26 21:09:40.509 [main] INFO  c.t.s.common.aspect.LoggingAspect - Method OpenAPIConfig.customOpenAPI() executed with result: class OpenAPI {
+    openapi: 3.0.1
+    info: class Info {
+        title: Spring Core
+        description: Spring default CRUD boilerplate
+        summary: null
+        termsOfService: null
+        contact: class Contact {
+            name: David Martinez Perez
+            url: https://github.com/N3oxX
+            email: davidmn208@gmail.com
+        }
+        license: null
+        version: 1.0
+    }
+    externalDocs: class ExternalDocumentation {
+        description: Spring Documentation
+        url: https://spring.io/projects/spring-boot
+    }
+    servers: null
+    security: null
+    tags: null
+    paths: null
+    components: null
+}
+2025-11-26 21:09:41.097 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-11-26 21:09:41.108 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-11-26 21:09:41.113 [main] INFO  c.t.spring.SpringCoreApplication - Started SpringCoreApplication in 3.629 seconds (process running for 4.026)
+2025-11-26 21:09:44.560 [http-nio-8080-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-26 21:09:44.560 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-11-26 21:09:44.561 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-11-26 21:09:44.579 [http-nio-8080-exec-2] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudController.findAll()
+2025-11-26 21:09:44.579 [http-nio-8080-exec-2] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudServiceImpl.getAll()
+2025-11-26 21:09:44.579 [http-nio-8080-exec-2] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudRepositoryImpl.getAll()
+2025-11-26 21:09:44.582 [http-nio-8080-exec-2] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: ListCrudRepository.findAll()
+2025-11-26 21:09:44.691 [http-nio-8080-exec-2] INFO  c.t.s.common.aspect.LoggingAspect - Method ListCrudRepository.findAll() executed with result: [EmployeeDBO(name=david, email=david@gmail.com, phone=941298234, age=null, salary=null, yearsOfService=null), EmployeeDBO(name=david, email=david@gmail.com, phone=941298234, age=null, salary=1000.0, yearsOfService=5)]
+2025-11-26 21:09:44.694 [http-nio-8080-exec-2] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudRepositoryImpl.getAll() executed with result: [Employee(name=david, email=david@gmail.com, phone=941298234, age=null, salary=null, yearsOfService=null), Employee(name=david, email=david@gmail.com, phone=941298234, age=null, salary=1000.0, yearsOfService=5)]
+2025-11-26 21:09:44.695 [http-nio-8080-exec-2] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudServiceImpl.getAll() executed with result: [EmployeeDTO(id=417723d1-8260-4078-9e7d-2a58e55db503, name=david, email=david@gmail.com, phone=941298234, salary=null, yearsOfService=null), EmployeeDTO(id=0c6be269-0d8f-4d49-a79b-46a720e2015c, name=david, email=david@gmail.com, phone=941298234, salary=1000.0, yearsOfService=5)]
+2025-11-26 21:09:44.698 [http-nio-8080-exec-2] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudController.findAll() executed with result: <200 OK OK,[EmployeeDTOResponse[id=417723d1-8260-4078-9e7d-2a58e55db503, name=david, email=david@gmail.com, phone=941298234, salary=null, yearsOfService=null], EmployeeDTOResponse[id=0c6be269-0d8f-4d49-a79b-46a720e2015c, name=david, email=david@gmail.com, phone=941298234, salary=1000.0, yearsOfService=5]],[]>
+2025-11-26 21:09:48.820 [http-nio-8080-exec-3] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: EmployeeController.calculateSalaryWithBonus(..)
+2025-11-26 21:09:48.821 [http-nio-8080-exec-3] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: EmployeeService.calculateSalaryWithLongevityBonus(..)
+2025-11-26 21:09:48.821 [http-nio-8080-exec-3] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudRepositoryImpl.getById(..)
+2025-11-26 21:09:48.821 [http-nio-8080-exec-3] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudRepository.findById(..)
+2025-11-26 21:09:48.847 [http-nio-8080-exec-3] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudRepository.findById(..) executed with result: Optional[EmployeeDBO(name=david, email=david@gmail.com, phone=941298234, age=null, salary=1000.0, yearsOfService=5)]
+2025-11-26 21:09:48.847 [http-nio-8080-exec-3] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudRepositoryImpl.getById(..) executed with result: Employee(name=david, email=david@gmail.com, phone=941298234, age=null, salary=1000.0, yearsOfService=5)
+2025-11-26 21:09:48.848 [http-nio-8080-exec-3] INFO  c.t.s.common.aspect.LoggingAspect - Method EmployeeService.calculateSalaryWithLongevityBonus(..) executed with result: 1500.0
+2025-11-26 21:09:48.848 [http-nio-8080-exec-3] INFO  c.t.s.common.aspect.LoggingAspect - Method EmployeeController.calculateSalaryWithBonus(..) executed with result: <200 OK OK,1500.0,[]>
+2025-11-26 21:09:58.251 [http-nio-8080-exec-4] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: EmployeeController.calculateSalaryWithBonus(..)
+2025-11-26 21:09:58.252 [http-nio-8080-exec-4] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: EmployeeService.calculateSalaryWithLongevityBonus(..)
+2025-11-26 21:09:58.252 [http-nio-8080-exec-4] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudRepositoryImpl.getById(..)
+2025-11-26 21:09:58.252 [http-nio-8080-exec-4] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: CrudRepository.findById(..)
+2025-11-26 21:09:58.260 [http-nio-8080-exec-4] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudRepository.findById(..) executed with result: Optional[EmployeeDBO(name=david, email=david@gmail.com, phone=941298234, age=null, salary=1000.0, yearsOfService=5)]
+2025-11-26 21:09:58.260 [http-nio-8080-exec-4] INFO  c.t.s.common.aspect.LoggingAspect - Method CrudRepositoryImpl.getById(..) executed with result: Employee(name=david, email=david@gmail.com, phone=941298234, age=null, salary=1000.0, yearsOfService=5)
+2025-11-26 21:09:58.260 [http-nio-8080-exec-4] INFO  c.t.s.common.aspect.LoggingAspect - Method EmployeeService.calculateSalaryWithLongevityBonus(..) executed with result: 1500.0
+2025-11-26 21:09:58.260 [http-nio-8080-exec-4] INFO  c.t.s.common.aspect.LoggingAspect - Method EmployeeController.calculateSalaryWithBonus(..) executed with result: <200 OK OK,1500.0,[]>
+2025-11-26 21:46:58.264 [main] INFO  c.t.s.c.i.p.r.EmployeeRepositoryTest - Starting EmployeeRepositoryTest using Java 17.0.14 with PID 26600 (started by N3oxX in C:\Users\N3oxX\IdeaProjects\spring-core)
+2025-11-26 21:46:58.267 [main] INFO  c.t.s.c.i.p.r.EmployeeRepositoryTest - No active profile set, falling back to 1 default profile: "default"
+2025-11-26 21:46:58.278 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-11-26 21:47:00.112 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-26 21:47:00.214 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 88 ms. Found 1 JPA repository interface.
+2025-11-26 21:47:00.354 [main] INFO  o.s.b.t.a.j.TestDatabaseAutoConfiguration$EmbeddedDataSourceBeanFactoryPostProcessor - Replacing 'dataSource' DataSource bean with embedded version
+2025-11-26 21:47:01.048 [main] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Starting embedded database: url='jdbc:h2:mem:2f07505c-04a8-4128-9d5c-479006a6cecf;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2025-11-26 21:47:01.820 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-26 21:47:01.989 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.5.3.Final
+2025-11-26 21:47:02.103 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-11-26 21:47:02.437 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-26 21:47:04.200 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-26 21:47:04.267 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-26 21:47:05.775 [main] INFO  c.t.s.common.aspect.LoggingAspect - Entering method: OpenAPIConfig.customOpenAPI()
+2025-11-26 21:47:05.780 [main] INFO  c.t.s.common.aspect.LoggingAspect - Method OpenAPIConfig.customOpenAPI() executed with result: class OpenAPI {
+    openapi: 3.0.1
+    info: class Info {
+        title: Spring Core
+        description: Spring default CRUD boilerplate
+        summary: null
+        termsOfService: null
+        contact: class Contact {
+            name: David Martinez Perez
+            url: https://github.com/N3oxX
+            email: davidmn208@gmail.com
+        }
+        license: null
+        version: 1.0
+    }
+    externalDocs: class ExternalDocumentation {
+        description: Spring Documentation
+        url: https://spring.io/projects/spring-boot
+    }
+    servers: null
+    security: null
+    tags: null
+    paths: null
+    components: null
+}
+2025-11-26 21:47:06.632 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-26 21:47:07.655 [main] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:2f07505c-04a8-4128-9d5c-479006a6cecf'
+2025-11-26 21:47:07.777 [main] INFO  c.t.s.c.i.p.r.EmployeeRepositoryTest - Started EmployeeRepositoryTest in 10.338 seconds (process running for 17.475)
+2025-11-26 21:47:09.123 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.template.spring.core.web.controller.EmployeeControllerTest]: EmployeeControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-11-26 21:47:09.181 [main] INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.template.spring.SpringCoreApplication for test class com.template.spring.core.web.controller.EmployeeControllerTest
+2025-11-26 21:47:09.217 [main] INFO  c.t.s.c.w.c.EmployeeControllerTest - Starting EmployeeControllerTest using Java 17.0.14 with PID 26600 (started by N3oxX in C:\Users\N3oxX\IdeaProjects\spring-core)
+2025-11-26 21:47:09.220 [main] INFO  c.t.s.c.w.c.EmployeeControllerTest - No active profile set, falling back to 1 default profile: "default"
+2025-11-26 21:47:09.700 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-11-26 21:47:09.701 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-11-26 21:47:09.705 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 3 ms
+2025-11-26 21:47:09.715 [main] INFO  c.t.s.c.w.c.EmployeeControllerTest - Started EmployeeControllerTest in 0.53 seconds (process running for 19.414)
+2025-11-26 21:47:10.402 [main] WARN  o.s.d.w.c.SpringDataJacksonConfiguration$PageModule$WarningLoggingModifier - Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2025-11-26 21:47:10.621 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'

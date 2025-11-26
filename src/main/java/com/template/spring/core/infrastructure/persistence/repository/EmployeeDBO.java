@@ -26,4 +26,8 @@ public class EmployeeDBO extends BaseEntity {
 
 
     private Integer age;
+
+    private Double salary;
+
+    private Integer yearsOfService;
 }

@@ -16,4 +16,8 @@ public class Employee extends BaseEntity {
     String phone;
 
     Integer age;
+    
+    Double salary;
+    
+    Integer yearsOfService;
 }
