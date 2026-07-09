@@ -19,6 +19,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.stream.Collectors;
 
 
@@ -27,6 +28,8 @@ import java.util.stream.Collectors;
  */
 @RequiredArgsConstructor
 public class CrudRepositoryImpl<T, I, D, B, R> implements CrudRepository<T, I> {
+
+    private static final Set<String> NON_PATCHABLE_FIELDS = Set.of("id", "createdAt", "updatedAt", "version");
 
     private final JpaRepository<B, I> repository;
     private final CrudMapper<T, D, B, R> mapper;
@@ -77,8 +80,8 @@ public class CrudRepositoryImpl<T, I, D, B, R> implements CrudRepository<T, I> {
                 .orElseThrow(() -> new UnknownEntityException("Entity not found"));
 
         updates.forEach((field, value) -> {
-            if ("id".equalsIgnoreCase(field)) {
-                throw new IllegalArgumentException("The 'id' field cannot be updated.");
+            if (NON_PATCHABLE_FIELDS.stream().anyMatch(field::equalsIgnoreCase)) {
+                throw new IllegalArgumentException("The '" + field + "' field cannot be updated.");
             }
             try {
                 String setterName = "set" + Character.toUpperCase(field.charAt(0)) + field.substring(1);

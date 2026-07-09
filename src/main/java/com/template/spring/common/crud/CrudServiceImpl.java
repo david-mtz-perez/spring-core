@@ -8,12 +8,14 @@ import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
+import org.springframework.transaction.annotation.Transactional;
 
 import java.util.List;
 import java.util.Map;
 import java.util.stream.Collectors;
 
 @RequiredArgsConstructor
+@Transactional
 public class CrudServiceImpl<T, I, D, B, R> implements CrudService<I, D> {
 
     private final CrudRepositoryImpl<T, I, D, B, R> repository;
@@ -28,6 +30,7 @@ public class CrudServiceImpl<T, I, D, B, R> implements CrudService<I, D> {
     }
 
     @Override
+    @Transactional(readOnly = true)
     public D getById(I id) throws UnknownEntityException {
         return mapper.EntityToDTO(repository.getById(id));
     }
@@ -38,6 +41,7 @@ public class CrudServiceImpl<T, I, D, B, R> implements CrudService<I, D> {
     }
 
     @Override
+    @Transactional(readOnly = true)
     public List<D> getAll() {
         return repository.getAll().stream().map(mapper::EntityToDTO).collect(Collectors.toList());
     }
@@ -54,6 +58,7 @@ public class CrudServiceImpl<T, I, D, B, R> implements CrudService<I, D> {
 
 
     @Override
+    @Transactional(readOnly = true)
     public Page<D> getPaginated(PaginatedDTO<D> paginatedDto) throws IllegalAccessException {
         Pageable pageable = PageRequest.of(paginatedDto.getCurrentPage(), paginatedDto.getPageSize(),
                 Sort.by(Sort.Direction.fromString(paginatedDto.getOrder().getOrderType()),
