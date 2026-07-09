@@ -40,7 +40,9 @@ public class LoggingAspect {
     )
     public void logAfterMethod(JoinPoint joinPoint, Object result) {
         if (notExcluded(joinPoint)) {
-            log.info("Method {} executed with result: {}", joinPoint.getSignature().toShortString(), result);
+            log.info("Method {} executed successfully", joinPoint.getSignature().toShortString());
+            // Full result (may contain PII) is only ever logged at DEBUG, never INFO+.
+            log.debug("Method {} result: {}", joinPoint.getSignature().toShortString(), result);
         }
     }
 

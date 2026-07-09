@@ -117,7 +117,7 @@ public abstract class CrudController<T, I, D, B, R> {
             @ApiResponse(responseCode = "400", description = "Invalid pagination request")
     })
     @PostMapping("/paginated")
-    public Page<R> getPaginated(@RequestBody PaginatedDTO<D> paginatedDto) throws IllegalAccessException {
+    public Page<R> getPaginated(@Valid @RequestBody PaginatedDTO<D> paginatedDto) throws IllegalAccessException {
         return service.getPaginated(paginatedDto).map(mapper::DTOToResponse);
     }
 
